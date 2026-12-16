@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cut to Music"
+  short_description: "Edit film clips to music with natural motion and dialogue"
+  default_prompt: "Use $cut-to-music to edit these clips to my song, preserving natural movement and mixing the film dialogue over the beat."
